@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Private Redesign Preview — Konekta Digital</title>
+<style>
+:root{--p:#0f766e;--p2:#0d9488;--soft:#ccfbf1;--bg:#f8fafc;--card:#fff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0}
+*{box-sizing:border-box}
+body{margin:0;padding-bottom:76px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.banner{background:#0b1120;color:#e2e8f0;padding:10px 14px;font-size:12.5px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.banner a{color:#5eead4;font-weight:700;text-decoration:none;border:1px solid rgba(94,234,212,.4);padding:5px 10px;border-radius:8px}
+.banner .b-links{display:flex;gap:8px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.brand{font-weight:800;font-size:18px;color:var(--ink)}
+.nav-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lsw button{border:none;background:#fff;padding:6px 10px;font-size:12px;font-weight:700;cursor:pointer;color:var(--muted)}
+.lsw button.active{background:var(--p);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;min-height:44px}
+.btn-p{background:var(--p);border-color:var(--p);color:#fff}
+.btn-wa{background:#16a34a;border-color:#16a34a;color:#fff}
+.hero{padding:48px 0 32px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--p);font-size:12px;font-weight:800;margin-bottom:12px}
+h1{margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.15;letter-spacing:-.025em}
+.sub{color:var(--muted);font-size:16px;margin:0 0 20px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 26px rgba(15,23,42,.06)}
+.info-row{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.info-row:last-child{border-bottom:none}
+.info-row span{font-size:11px;text-transform:uppercase;color:var(--muted);font-weight:700;letter-spacing:.05em}
+section{padding:30px 0}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px}
+.svc strong{display:block;margin-bottom:4px;font-size:15px}
+.svc small{color:var(--muted);font-size:13px}
+.qa-box{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;max-width:680px}
+.qa-q{background:#f1f5f9;padding:11px 14px;border-radius:11px;font-size:14px;margin-bottom:10px}
+.qa-btns{display:flex;flex-wrap:wrap;gap:8px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;justify-content:center;z-index:30}
+.sticky .btn{flex:1;max-width:260px}
+.modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.6);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+.modal-bg.open{display:flex}
+.modal{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:440px;max-height:92vh;overflow-y:auto}
+.modal label{display:block;font-size:12px;font-weight:700;margin:10px 0 4px;color:var(--muted)}
+.modal input,.modal select,.modal textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;font:inherit}
+.out-box{margin-top:12px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:10px;padding:12px;font-size:13px;white-space:pre-wrap}
+.err{padding:60px 20px;text-align:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:28px 0 18px}}
+</style>
+</head>
+<body>
+<div class="banner">
+  <span id="ban-txt">Private Redesign Preview by Konekta Digital — Unofficial Concept</span>
+  <div class="b-links">
+    <a id="ban-audit" href="./audit.html">Audit Scorecard</a>
+    <a id="ban-claim" href="https://wa.me/381656772870" target="_blank" rel="noopener">Claim Preview</a>
+    <a href="./index.html">Studio Home</a>
+  </div>
+</div>
+<div id="app"><div class="wrap err">Loading preview…</div></div>
+<div class="modal-bg" id="mbg">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <strong id="m-title" style="font-size:17px">Book / Request Quote</strong>
+      <button type="button" class="btn" style="padding:4px 10px;min-height:34px" id="m-close">✕</button>
+    </div>
+    <form id="m-form">
+      <label id="ml-svc">Service</label><select id="mf-svc"></select>
+      <label id="ml-name">Your name</label><input id="mf-name" required placeholder="Name">
+      <label id="ml-phone">Phone / Email</label><input id="mf-phone" required placeholder="+381... / email">
+      <label id="ml-when">Preferred day / note</label><input id="mf-when" placeholder="e.g. Tomorrow morning">
+      <button class="btn btn-p" style="width:100%;margin-top:14px" type="submit" id="m-sub">Prepare Request</button>
+    </form>
+    <div id="m-out" style="display:none"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const PAL={
+    dental_clinic:{p:"#0284c7",p2:"#0369a1",soft:"#e0f2fe"},
+    medical_clinic:{p:"#0f766e",p2:"#115e59",soft:"#ccfbf1"},
+    winery_hospitality:{p:"#7f1d1d",p2:"#991b1b",soft:"#fee2e2"},
+    local_service:{p:"#1e3a8a",p2:"#1d4ed8",soft:"#dbeafe"}
+  };
+  const UI={
+    en:{book:"Request Appointment / Quote",call:"Call",wa:"WhatsApp",svcs:"Services",loc:"Location",phone:"Phone",site:"Current Site",qaT:"Quick Preview Assistant",qaQ:"How can we help you today?",ctaSub:"Fast mobile booking and direct inquiry experience built for",mSvc:"Select service",mName:"Your name",mPhone:"Phone or email",mWhen:"Preferred time / note",mSub:"Preview Request Summary",note:"Interactive concept preview — no live booking submitted.",sendK:"Send this concept to Konekta"},
+    sr:{book:"Zakaži / Pošalji upit",call:"Pozovi",wa:"WhatsApp",svcs:"Usluge",loc:"Lokacija",phone:"Telefon",site:"Trenutni sajt",qaT:"Brzi asistent (demo)",qaQ:"Kako možemo da vam pomognemo danas?",ctaSub:"Brzo mobilno zakazivanje i direktan kontakt za",mSvc:"Izaberite uslugu",mName:"Vaše ime",mPhone:"Telefon ili mejl",mWhen:"Željeni termin / napomena",mSub:"Prikaži poruku za slanje",note:"Interaktivni demo prikaz — upit se ne šalje uživo.",sendK:"Preuzmi ovaj prikaz"},
+    hu:{book:"Időpontfoglalás / Ajánlatkérés",call:"Hívás",wa:"WhatsApp",svcs:"Szolgáltatások",loc:"Helyszín",phone:"Telefon",site:"Jelenlegi oldal",qaT:"Gyors asszisztens (demó)",qaQ:"Miben segíthetünk ma?",ctaSub:"Gyors mobil foglalás és közvetlen kapcsolat:",mSvc:"Válasszon szolgáltatást",mName:"Név",mPhone:"Telefon vagy e-mail",mWhen:"Kívánt időpont / megjegyzés",mSub:"Kérelem előnézete",note:"Interaktív előnézet — valós foglalás nem kerül elküldésre.",sendK:"Előnézet igénylése"}
+  };
+  const esc=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const slug=new URLSearchParams(location.search).get("p")||"";
+  let item=null,lang="en";
+
+  function render(){
+    const u=UI[lang]||UI.en;
+    const isEU=item.track==="EU_REGIONAL";
+    const langs=isEU?["sr","hu","en"]:["en"];
+    const pal=PAL[item.category]||PAL.local_service;
+    document.documentElement.style.setProperty("--p",pal.p);
+    document.documentElement.style.setProperty("--p2",pal.p2);
+    document.documentElement.style.setProperty("--soft",pal.soft);
+    document.title=`${item.business_name} — Private Preview | Konekta Digital`;
+    document.getElementById("ban-txt").textContent=`Private Redesign Preview prepared exclusively for ${item.business_name} by Konekta Digital — Unofficial Concept`;
+    document.getElementById("ban-audit").href=`./audit.html?p=${encodeURIComponent(item.slug)}`;
+    document.getElementById("ban-claim").href=`https://wa.me/381656772870?text=${encodeURIComponent("Hi Adrian, I saw the preview for "+item.business_name+" and would like to discuss it.")}`;
+    const svcs=item.services&&item.services.length?item.services:["Primary Consultation","Standard Service","Priority Request"];
+    const wa=item.whatsapp_number?`https://wa.me/${item.whatsapp_number}`:"";
+    const tel=item.public_phone?`tel:${item.public_phone.replace(/[^\d+]/g,"")}`:"";
+    const safeSite=/^https?:\/\//i.test(item.website_url||"")?item.website_url:"";
+
+    document.getElementById("app").innerHTML=`
+      <header><div class="wrap nav">
+        <div class="brand">${esc(item.business_name)}</div>
+        <div class="nav-r">
+          ${langs.length>1?`<div class="lsw">${langs.map(l=>`<button type="button" data-l="${l}" class="${l===lang?'active':''}">${l.toUpperCase()}</button>`).join("")}</div>`:""}
+          <button type="button" class="btn btn-p" id="open-m1">${esc(u.book)}</button>
+        </div>
+      </div></header>
+      <main class="wrap">
+        <div class="hero">
+          <div>
+            <span class="tag">${esc(item.city)}${item.country?", "+esc(item.country):""} · ${esc(item.category.replace("_"," "))}</span>
+            <h1>${esc(item.business_name)}</h1>
+            <p class="sub">${esc(u.ctaSub)} ${esc(item.business_name)}.</p>
+            <div class="cta">
+              <button type="button" class="btn btn-p" id="open-m2">${esc(u.book)}</button>
+              ${wa?`<a class="btn btn-wa" href="${esc(wa)}" target="_blank" rel="noopener">${esc(u.wa)}</a>`:""}
+              ${tel?`<a class="btn" href="${esc(tel)}">${esc(u.call)} ${esc(item.public_phone)}</a>`:""}
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-row"><span>${esc(u.loc)}</span><strong>${esc(item.address||item.city)}</strong></div>
+            ${item.public_phone?`<div class="info-row"><span>${esc(u.phone)}</span><strong>${esc(item.public_phone)}</strong></div>`:""}
+            ${safeSite?`<div class="info-row"><span>${esc(u.site)}</span><a href="${esc(safeSite)}" target="_blank" rel="noopener">${esc(safeSite)}</a></div>`:""}
+          </div>
+        </div>
+        <section>
+          <h2 style="margin:0 0 12px">${esc(u.svcs)}</h2>
+          <div class="svc-grid">${svcs.map(s=>`<div class="svc"><strong>${esc(s)}</strong><small>${esc(u.book)}</small></div>`).join("")}</div>
+        </section>
+        <section>
+          <div class="qa-box">
+            <strong style="display:block;margin-bottom:8px">${esc(u.qaT)}</strong>
+            <div class="qa-q" id="qa-text">${esc(u.qaQ)}</div>
+            <div class="qa-btns">${svcs.slice(0,3).map(s=>`<button type="button" class="btn" style="font-size:13px" data-s="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+          </div>
+        </section>
+      </main>
+      <div class="sticky">
+        <button type="button" class="btn btn-p" id="open-m3">${esc(u.book)}</button>
+        ${wa?`<a class="btn btn-wa" href="${esc(wa)}" target="_blank" rel="noopener">${esc(u.wa)}</a>`:(tel?`<a class="btn" href="${esc(tel)}">${esc(u.call)}</a>`:"")}
+      </div>`;
+
+    document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;render();});
+    const openM=()=>{
+      document.getElementById("m-title").textContent=u.book;
+      document.getElementById("ml-svc").textContent=u.mSvc;
+      document.getElementById("ml-name").textContent=u.mName;
+      document.getElementById("ml-phone").textContent=u.mPhone;
+      document.getElementById("ml-when").textContent=u.mWhen;
+      document.getElementById("m-sub").textContent=u.mSub;
+      document.getElementById("mf-svc").innerHTML=svcs.map(s=>`<option>${esc(s)}</option>`).join("");
+      document.getElementById("m-out").style.display="none";
+      document.getElementById("mbg").classList.add("open");
+    };
+    ["open-m1","open-m2","open-m3"].forEach(id=>{const el=document.getElementById(id);if(el)el.onclick=openM;});
+    document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{
+      document.getElementById("qa-text").textContent=`${b.dataset.s} — ${u.book}`;
+      openM();
+      document.getElementById("mf-svc").value=b.dataset.s;
+    });
+  }
+  document.getElementById("m-close").onclick=()=>document.getElementById("mbg").classList.remove("open");
+  document.getElementById("m-form").onsubmit=e=>{
+    e.preventDefault();
+    const u=UI[lang]||UI.en;
+    const summary=`${item.business_name}\nService: ${document.getElementById("mf-svc").value}\nName: ${document.getElementById("mf-name").value}\nContact: ${document.getElementById("mf-phone").value}\nNote: ${document.getElementById("mf-when").value}`;
+    const out=document.getElementById("m-out");
+    out.style.display="block";
+    out.innerHTML=`<div class="out-box"><strong>${esc(u.note)}</strong>\n\n${esc(summary)}</div>`;
+  };
+  fetch("./prospects_public.json").then(r=>r.json()).then(list=>{
+    item=(list||[]).find(x=>x.slug===slug);
+    if(!item){document.getElementById("app").innerHTML='<div class="wrap err"><h2>Preview not found</h2><a class="btn btn-p" href="./index.html">Back to Studio</a></div>';return;}
+    lang=(item.track==="EU_REGIONAL"&&["sr","hu","en"].includes(item.primary_language))?item.primary_language:"en";
+    render();
+  }).catch(()=>{document.getElementById("app").innerHTML='<div class="wrap err">Unable to load preview data.</div>';});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Website Conversion Audit Scorecard — Konekta Digital</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px 12px 48px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f1f5f9;color:#0f172a;line-height:1.5}
+.bar{max-width:860px;margin:0 auto 12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:9px;font-weight:700;font-size:13px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;text-decoration:none;cursor:pointer}
+.btn-p{background:#0f766e;border-color:#0f766e;color:#fff}
+.btn-wa{background:#16a34a;border-color:#16a34a;color:#fff}
+.sheet{max-width:860px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:26px;box-shadow:0 12px 28px rgba(15,23,42,.08)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:16px;border-bottom:2px solid #0f172a}
+.kicker{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0f766e}
+h1{margin:4px 0;font-size:clamp(22px,3.2vw,28px)}
+.meta{font-size:13px;color:#475569}
+.gauge{min-width:118px;text-align:center;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 14px}
+.gauge strong{display:block;font-size:30px;line-height:1.1;color:#d97706}
+.gauge.hot strong{color:#dc2626}
+.gauge span{font-size:11px;font-weight:700;text-transform:uppercase;color:#64748b}
+h2{margin:20px 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#334155}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.cell{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px}
+.cell .k{font-size:10.5px;text-transform:uppercase;font-weight:800;color:#64748b}
+.cell .v{font-size:14px;font-weight:800;margin-top:3px;word-break:break-word}
+.ok{color:#047857}.bad{color:#b91c1c}
+ul.issues{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px}
+.offer{margin-top:18px;border:2px solid #0f766e;background:#f0fdf4;border-radius:14px;padding:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.offer strong{font-size:17px}
+.offer .price{font-size:24px;font-weight:800;color:#047857}
+.foot{margin-top:20px;padding-top:14px;border-top:1px solid #e2e8f0;font-size:12px;color:#64748b}
+@media print{body{background:#fff;padding:0}.bar{display:none}.sheet{box-shadow:none;border:none;padding:0}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="btn btn-p" id="lnk-prev" href="./preview.html">Open Live Preview</a>
+    <a class="btn" href="./index.html">Studio Home</a>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+    <a class="btn btn-wa" id="lnk-wa" href="https://wa.me/381656772870" target="_blank" rel="noopener">Discuss on WhatsApp</a>
+  </div>
+</div>
+<div class="sheet" id="sheet">Loading scorecard…</div>
+<script>
+(function(){
+  const esc=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const slug=new URLSearchParams(location.search).get("p")||"";
+  fetch("./prospects_public.json").then(r=>r.json()).then(list=>{
+    const p=(list||[]).find(x=>x.slug===slug);
+    if(!p){document.getElementById("sheet").innerHTML="<h2>Audit scorecard not found</h2>";return;}
+    const a=p.audit||{};
+    const sc=p.opportunity_score||0;
+    document.title=`${p.business_name} — Conversion Audit | Konekta Digital`;
+    document.getElementById("lnk-prev").href=`./preview.html?p=${encodeURIComponent(p.slug)}`;
+    document.getElementById("lnk-wa").href=`https://wa.me/381656772870?text=${encodeURIComponent("Hi Adrian, I reviewed the audit scorecard for "+p.business_name+".")}`;
+    const pkg=p.currency==="USD"
+      ?(p.estimated_deal_value<=490?{n:"Conversion Refresh",pr:"$490"}:{n:"Trilingual Booking Machine",pr:"$990"})
+      :(p.estimated_deal_value<=390?{n:"Conversion Refresh",pr:"€390"}:{n:"Trilingual Booking Machine",pr:"€790"});
+    const botNote=a.http_status===403||a.http_status===202?` (automated probe returned HTTP ${a.http_status} — likely bot/WAF protection)`:"";
+    const c=(k,v,cls="")=>`<div class="cell"><div class="k">${esc(k)}</div><div class="v ${cls}">${esc(v)}</div></div>`;
+    const issues=(a.issues||[]).length?`<ul class="issues">${a.issues.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:`<p class="meta">No major technical blockers detected; focus on booking &amp; conversion polish.</p>`;
+    document.getElementById("sheet").innerHTML=`
+      <div class="head">
+        <div>
+          <div class="kicker">Konekta Digital · Website Conversion Audit</div>
+          <h1>${esc(p.business_name)}</h1>
+          <div class="meta">${esc(p.city)}, ${esc(p.country)} · ${esc(p.website_url||"No URL")} · Audited ${esc((a.audited_at||"").slice(0,10))}${esc(botNote)}</div>
+        </div>
+        <div class="gauge ${sc>=60?'hot':''}"><strong>${sc}/100</strong><span>Opportunity Score</span></div>
+      </div>
+      <h2>Measured Technical Checks</h2>
+      <div class="grid">
+        ${c("HTTPS Security",a.uses_https?"Enabled":"Missing (HTTP)",a.uses_https?"ok":"bad")}
+        ${c("SSL Certificate",a.ssl_valid?"Valid":"Invalid / Error",a.ssl_valid?"ok":"bad")}
+        ${c("Initial Load",a.load_ms!=null?a.load_ms+" ms":"—",a.load_ms!=null&&a.load_ms<=2000?"ok":"bad")}
+        ${c("Mobile Viewport",a.has_viewport?"Present":"Missing",a.has_viewport?"ok":"bad")}
+        ${c("Meta Description",a.has_meta_desc?"Present":"Missing",a.has_meta_desc?"ok":"bad")}
+        ${c("Booking / Quote CTA",a.has_booking_cta?"Detected":"Missing",a.has_booking_cta?"ok":"bad")}
+        ${c("WhatsApp Chat Link",a.has_whatsapp?"Detected":"Missing",a.has_whatsapp?"ok":"bad")}
+        ${c("Detected Languages",(a.languages_detected||[]).join(", ").toUpperCase()||"None")}
+      </div>
+      <h2>Detected Conversion Leaks</h2>
+      ${issues}
+      <div class="offer">
+        <div>
+          <div class="kicker">Recommended Package (Preview-First)</div>
+          <strong>${esc(pkg.n)}</strong>
+          <div class="meta">50% kickoff / 50% on launch · Pay nothing until you approve your preview.</div>
+        </div>
+        <div class="price">${esc(pkg.pr)}</div>
+      </div>
+      <div class="foot">Prepared by Adrian Vičik · Konekta Digital · h1ghe3a@protonmail.com · +381 65 677 2870</div>`;
+  }).catch(()=>{document.getElementById("sheet").textContent="Unable to load audit data.";});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1499 @@
+[
+  {
+    "slug": "era-servis-subotica",
+    "business_name": "ERA Servis",
+    "track": "EU_REGIONAL",
+    "category": "local_service",
+    "city": "Subotica",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "http://www.era.co.rs",
+    "public_phone": "+381 63 863-1576",
+    "whatsapp_number": "381638631576",
+    "address": "Jovana Mikića 150, Subotica",
+    "services": [
+      "Prodaja i montaža klima uređaja (Daikin, Fujitsu, LG, Vivax)",
+      "Servisiranje i čišćenje klima uređaja",
+      "Popravka bele tehnike i ventilacionih sistema"
+    ],
+    "estimated_deal_value": 390.0,
+    "currency": "EUR",
+    "opportunity_score": 90,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": false,
+      "ssl_valid": false,
+      "load_ms": 184,
+      "has_viewport": false,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [],
+      "issues": [
+        "Site does not use HTTPS",
+        "Missing mobile viewport tag (poor mobile usability)",
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "novum-dental-pecs",
+    "business_name": "Novum Dental Fogászat és Szájsebészet",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Pécs",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "sr"
+    ],
+    "website_url": "https://novumdental.hu",
+    "public_phone": "+36 30 296 7272",
+    "whatsapp_number": "36302967272",
+    "address": "7624 Pécs, Petőfi Sándor utca 27.",
+    "services": [
+      "Implantáció és csontpótlás",
+      "Szájsebészet",
+      "Esztétikus fogászat és fogfehérítés",
+      "Parodontológia",
+      "Hagyományos és implantátumra rögzített fogpótlások"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 70,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 403,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 152,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: SR",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "delic-dent-novi-sad",
+    "business_name": "Stomatološka ordinacija Delić Dent",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Novi Sad",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://www.delicdent.rs",
+    "public_phone": "+381 63 167-6742",
+    "whatsapp_number": "381631676742",
+    "address": "Kornelija Stankovića 44, 21000 Novi Sad",
+    "services": [
+      "Ugradnja zubnih implantata",
+      "Fiksna protetika (krunice, mostovi, fasete)",
+      "Mobilna protetika (proteze)",
+      "Oralna hirurgija"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 50,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 613,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "sr"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "dolium-pince-villany",
+    "business_name": "Dolium Pincészet és Vendégház",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Villány",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://doliumpince.hu",
+    "public_phone": "+36 30 776 4959",
+    "whatsapp_number": "36307764959",
+    "address": "7773 Villány, Baross Gábor utca 75.",
+    "services": [
+      "Családi pincészet és saját termelésű villányi borok",
+      "Borkóstolók és borvacsorák (25 és 50 fős helyszín)",
+      "Apartman szálláslehetőség Villányban"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 50,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:36+00:00",
+      "http_status": 200,
+      "uses_https": false,
+      "ssl_valid": false,
+      "load_ms": 1284,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "Site does not use HTTPS",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "frigo-deki-klime-sombor",
+    "business_name": "Frigo Deki Klime",
+    "track": "EU_REGIONAL",
+    "category": "local_service",
+    "city": "Sombor",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://frigodekiklime.rs",
+    "public_phone": "+381 61 301 2253",
+    "whatsapp_number": "381613012253",
+    "address": "Sombor, Serbia",
+    "services": [
+      "Ugradnja, servis i prodaja klima uređaja",
+      "Servis i punjenje auto-klima uređaja",
+      "Rashladni sistemi, hladnjače i solarni sistemi"
+    ],
+    "estimated_deal_value": 390.0,
+    "currency": "EUR",
+    "opportunity_score": 50,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 437,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "nas-salas-sombor",
+    "business_name": "Naš salaš",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Sombor",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://nassalas.com",
+    "public_phone": "+381 63 73 77 155",
+    "whatsapp_number": "381637377155",
+    "address": "Gradina 83, 25000 Sombor",
+    "services": [
+      "Etno restoran sa tradicionalnom vojvođanskom kuhinjom",
+      "Smeštaj u sobama (Majkina i Bakina soba)",
+      "Najavljene posete i proslave"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 50,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 509,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "dida-hornjakov-salas-sombor",
+    "business_name": "Dida Hornjakov salaš",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Sombor",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://didahornjakovsalas.com",
+    "public_phone": "+381 63 193 61 72",
+    "whatsapp_number": "381631936172",
+    "address": "Stari Sivački put 41, 25000 Sombor",
+    "services": [
+      "Tradicionalni vojvođanski salaš i etno zbirka",
+      "Smeštajni kapaciteti",
+      "Domaća kuhinja i najavljene grupne posete"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 45,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 2188,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "Slow initial load time (2188 ms)",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "fiziopraktik-hm-novi-sad",
+    "business_name": "FizioPraktik HM",
+    "track": "EU_REGIONAL",
+    "category": "medical_clinic",
+    "city": "Novi Sad",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://fiziopraktik.rs",
+    "public_phone": "+381 65 821-31-51",
+    "whatsapp_number": "381658213151",
+    "address": "Petefi Šandora 32, Novi Sad",
+    "services": [
+      "Fizikalna medicina i rehabilitacija",
+      "Manuelna i aparaturna limfna drenaža",
+      "Shock wave terapija",
+      "Estetski tretmani lica i tela"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 45,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 434,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: HU"
+      ]
+    }
+  },
+  {
+    "slug": "vezer-allatorvosi-kozpont-szeged",
+    "business_name": "Vezér Állatorvosi Központ",
+    "track": "EU_REGIONAL",
+    "category": "local_service",
+    "city": "Szeged",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "sr"
+    ],
+    "website_url": "https://szegediallatorvos.hu",
+    "public_phone": "+36 62 652 371",
+    "whatsapp_number": "",
+    "address": "6724 Szeged, Klapka tér 10.",
+    "services": [
+      "Ambuláns és sürgősségi állatorvosi ellátás",
+      "Ortopédiai és lágysebészeti műtőblokk",
+      "CT, digitális röntgen és ultrahang diagnosztika",
+      "24 órás kórházi megfigyelés és állatkozmetika"
+    ],
+    "estimated_deal_value": 390.0,
+    "currency": "EUR",
+    "opportunity_score": 45,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:36+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 415,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: SR"
+      ]
+    }
+  },
+  {
+    "slug": "vinarija-reljic-palic",
+    "business_name": "Vinarija Reljić",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Palić",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://www.vinarijareljic.com",
+    "public_phone": "+381 65 988 80 14",
+    "whatsapp_number": "381659888014",
+    "address": "Kanjiški put 66, 24413 Palić",
+    "services": [
+      "Porodična vinarija i barik podrum",
+      "Degustaciona sala i terasa sa pogledom na vinograd",
+      "Najavljene vinske ture i degustacije"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 45,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 3666,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "sr"
+      ],
+      "issues": [
+        "Slow initial load time (3666 ms)",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, HU",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "kecskes-pince-villany",
+    "business_name": "Kecskés Pince és Borház",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Villány",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://kecskespince.hu",
+    "public_phone": "+36 30 553 9758",
+    "whatsapp_number": "36305539758",
+    "address": "7773 Villány, Dózsa György u. 29.",
+    "services": [
+      "Családi borászat és borkóstolás",
+      "Vendégház a történelmi pincesoron (2 szoba, 5 fő)",
+      "Borvásárlás helyben"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 35,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:36+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1318,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "otto-panzio-villany",
+    "business_name": "Ottó Panzió és Pince",
+    "track": "EU_REGIONAL",
+    "category": "winery_hospitality",
+    "city": "Villány",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://ottopanzio.hu",
+    "public_phone": "+36 30 936 3877",
+    "whatsapp_number": "36309363877",
+    "address": "7773 Villány, Petőfi Sándor utca 5.",
+    "services": [
+      "Kétágyas és családi szobák, apartmanok",
+      "Saját borospince és vendéglátás",
+      "Szálláshely a Villányi borvidéken"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 35,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 472,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "westchase-dental-associates-tampa",
+    "business_name": "Westchase Dental Associates",
+    "track": "US_LOCAL",
+    "category": "dental_clinic",
+    "city": "Tampa",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://www.westchasedentalassociates.com",
+    "public_phone": "+1 813-818-0600",
+    "whatsapp_number": "",
+    "address": "11369 Countryway Blvd, Tampa, FL 33626",
+    "services": [
+      "Preventive exams & cleanings",
+      "Cosmetic veneers & whitening",
+      "Dental implants, crowns & bridges",
+      "Periodontal & sleep apnea care"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 35,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:38+00:00",
+      "http_status": 202,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 880,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "a-z-auto-pecs",
+    "business_name": "A-Z Autó Pécs",
+    "track": "EU_REGIONAL",
+    "category": "local_service",
+    "city": "Pécs",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://azautopecs.hu",
+    "public_phone": "+36 70 387 5397",
+    "whatsapp_number": "36703875397",
+    "address": "7632 Pécs, Táncsics Mihály u. 61.",
+    "services": [
+      "Gumiszerviz és centírozás",
+      "Külső-belső autókozmetika és autóápolás",
+      "Autóklíma szerviz és feltöltés"
+    ],
+    "estimated_deal_value": 390.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:36+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 237,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "alfold-dent-szeged",
+    "business_name": "Alföld Dent Fogászat",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Szeged",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://alfolddent.hu",
+    "public_phone": "+36 70 319 6179",
+    "whatsapp_number": "36703196179",
+    "address": "6725 Szeged, Alföldi utca 29.",
+    "services": [
+      "Állapotfelmérés és kezelési terv",
+      "Esztétikus fogtömések és fogfehérítés",
+      "Fájdalommentes gyökérkezelés",
+      "Esztétikus fogpótlások (cirkon koronák)"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 689,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "dental-a-subotica",
+    "business_name": "Dental-A",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Subotica",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en"
+    ],
+    "website_url": "https://www.dentala.rs",
+    "public_phone": "+381 62 151-72-11",
+    "whatsapp_number": "381621517211",
+    "address": "Partizanskih baza 8, Subotica",
+    "services": [
+      "Polivalentna stomatologija",
+      "Parodontologija i higijena",
+      "Keramički i cirkonijum radovi",
+      "Endodoncija",
+      "Estetska medicina (hijaluronski fileri i botoks)"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 339,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "sr"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN"
+      ]
+    }
+  },
+  {
+    "slug": "feketesas-klinika-szeged",
+    "business_name": "Feketesas Klinika",
+    "track": "EU_REGIONAL",
+    "category": "medical_clinic",
+    "city": "Szeged",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://feketesasklinika.hu",
+    "public_phone": "+36 30 348 7111",
+    "whatsapp_number": "36303487111",
+    "address": "6720 Szeged, Feketesas utca 25. III. emelet",
+    "services": [
+      "Plasztikai sebészet és esztétikai lézerkezelések",
+      "Bőrgyógyászat",
+      "Általános és érsebészet",
+      "Nőgyógyászat és diagnosztikai ultrahang"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 450,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "hilliards-air-conditioning-ocala",
+    "business_name": "Hilliard's Air Conditioning & Heating Inc.",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Ocala",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://hilliardsairandheat.com",
+    "public_phone": "+1 352-622-9390",
+    "whatsapp_number": "",
+    "address": "1010 SW 33rd Ave, Ocala, FL 34474",
+    "services": [
+      "Residential & commercial HVAC",
+      "AC repair & installation",
+      "Preventative maintenance contracts",
+      "Blown & batt insulation services"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:36+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 993,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": false,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No online booking or quote-request CTA detected",
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "med-and-beauty-pecs",
+    "business_name": "med&beauty Orvos-esztétika",
+    "track": "EU_REGIONAL",
+    "category": "medical_clinic",
+    "city": "Pécs",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://medandbeauty.hu",
+    "public_phone": "+36 70 944 4449",
+    "whatsapp_number": "36709444449",
+    "address": "Pécs, Hungária utca 34.",
+    "services": [
+      "Orvos-esztétikai kezelések",
+      "Bőrgyógyászati és bőrrejuvenációs kezelések",
+      "Ránctalanító eljárások",
+      "ZO Skin Health bőrápolási konzultáció"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 338,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "poliklinika-novamed-subotica",
+    "business_name": "Poliklinika NovaMed",
+    "track": "EU_REGIONAL",
+    "category": "medical_clinic",
+    "city": "Subotica",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "en",
+      "hu"
+    ],
+    "website_url": "https://novamed.rs",
+    "public_phone": "+381 64 537-23-23",
+    "whatsapp_number": "381645372323",
+    "address": "Banijska 57, 24000 Subotica",
+    "services": [
+      "Ginekologija i akušerstvo (4D ultrazvuk)",
+      "Pedijatrija i neonatologija",
+      "Interna medicina i urologija",
+      "Laboratorijske i mikrobiološke analize",
+      "INDIBA PRO i fizioterapija za mame i bebe"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 521,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: HU"
+      ]
+    }
+  },
+  {
+    "slug": "vamos-fogaszat-szeged",
+    "business_name": "Dr. Vámos Dóra Fogorvosi Rendelő",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Szeged",
+    "country": "HU",
+    "primary_language": "hu",
+    "missing_languages": [
+      "en",
+      "sr"
+    ],
+    "website_url": "https://drvamosdora.hu",
+    "public_phone": "+36 30 537 7457",
+    "whatsapp_number": "36305377457",
+    "address": "6722 Szeged, Kálvária sugárút 3.",
+    "services": [
+      "Esztétikai és konzerváló fogászat",
+      "Fogpótlások",
+      "Parodontológia",
+      "Gyermekfogászat",
+      "Endodoncia (gyökérkezelés)"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 30,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:35+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1189,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "hu"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing target languages: EN, SR"
+      ]
+    }
+  },
+  {
+    "slug": "jds-tree-service-landscaping-tampa",
+    "business_name": "JD's Tree Service & Landscaping",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Tampa",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://jdstreesvc.com",
+    "public_phone": "+1 813-245-6247",
+    "whatsapp_number": "",
+    "address": "Tampa, FL 33611 (service area: Tampa Bay & West Central Florida)",
+    "services": [
+      "Tree trimming & pruning",
+      "24/7 emergency tree removal",
+      "Stump grinding & palm tree care",
+      "Land clearing & landscaping"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 25,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:38+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 4394,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "Slow initial load time (4394 ms)",
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "ardent-centar-sombor",
+    "business_name": "Ardent Centar",
+    "track": "EU_REGIONAL",
+    "category": "dental_clinic",
+    "city": "Sombor",
+    "country": "RS",
+    "primary_language": "sr",
+    "missing_languages": [
+      "hu"
+    ],
+    "website_url": "https://ardentcentar.rs",
+    "public_phone": "+381 66 303-161",
+    "whatsapp_number": "38166303161",
+    "address": "Batinska 4, Sombor",
+    "services": [
+      "Implantologija",
+      "Oralna hirurgija",
+      "Zubna protetika",
+      "Estetska stomatologija",
+      "CBCT i RTG dijagnostika"
+    ],
+    "estimated_deal_value": 790.0,
+    "currency": "EUR",
+    "opportunity_score": 20,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:34+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 675,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": true,
+      "languages_detected": [
+        "en",
+        "sr"
+      ],
+      "issues": [
+        "Missing target languages: HU"
+      ]
+    }
+  },
+  {
+    "slug": "complete-family-dentistry-indianapolis",
+    "business_name": "Complete Family Dentistry",
+    "track": "US_LOCAL",
+    "category": "dental_clinic",
+    "city": "Indianapolis",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://completefamilydentistryindy.com",
+    "public_phone": "+1 317-293-4020",
+    "whatsapp_number": "",
+    "address": "2955 North High School Road, Indianapolis, IN 46224",
+    "services": [
+      "General dentistry & cleanings",
+      "Crowns, bridges & dentures",
+      "Implant restorations",
+      "Teeth whitening & root canals"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 20,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:40+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1473,
+      "has_viewport": true,
+      "has_meta_desc": false,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected",
+        "Missing meta description for search snippets"
+      ]
+    }
+  },
+  {
+    "slug": "a-budget-tree-service-winter-springs",
+    "business_name": "A Budget Tree Service, Inc.",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Winter Springs",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://www.abudgettreeservice.com",
+    "public_phone": "+1 407-327-2520",
+    "whatsapp_number": "",
+    "address": "710 E State Road 434, Winter Springs, FL 32708",
+    "services": [
+      "Tree removal",
+      "Tree trimming & pruning",
+      "Stump grinding",
+      "Emergency storm tree services"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:39+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 704,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "beaches-family-dentistry-jax-beach",
+    "business_name": "Beaches Family Dentistry",
+    "track": "US_LOCAL",
+    "category": "dental_clinic",
+    "city": "Jacksonville Beach",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://beachesfamilydentistry.com",
+    "public_phone": "+1 904-246-7554",
+    "whatsapp_number": "",
+    "address": "120 9th Ave. North, Jacksonville Beach, FL 32250",
+    "services": [
+      "Preventive dentistry",
+      "Restorative dentistry",
+      "Cosmetic dentistry"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:38+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 894,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "blackoak-landscape-jacksonville",
+    "business_name": "Blackoak Landscape",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Jacksonville",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://blackoaklandscape.com",
+    "public_phone": "+1 904-629-1216",
+    "whatsapp_number": "",
+    "address": "2862 Ballard Oaks Road, Jacksonville, FL 32207",
+    "services": [
+      "Landscape design & xeriscaping",
+      "Paver patios & hardscaping",
+      "Retaining walls & outdoor kitchens",
+      "Sprinkler systems & landscape lighting"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:38+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1653,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "crosier-and-son-roofing-gainesville",
+    "business_name": "Crosier & Son Roofing, Inc.",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Gainesville",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://www.crosierroofing.com",
+    "public_phone": "+1 352-372-0200",
+    "whatsapp_number": "",
+    "address": "6721 NW 18th Drive, Gainesville, FL 32653",
+    "services": [
+      "Residential roofing & re-roofing",
+      "Shingle & metal roofs",
+      "Roof inspections & repairs",
+      "Asbestos removal & built-up roofing"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:37+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 809,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "jf-baker-roofing-columbus",
+    "business_name": "JF Baker Roofing",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Columbus",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://jfbakerroofing.com",
+    "public_phone": "+1 614-297-7663",
+    "whatsapp_number": "",
+    "address": "1496 Delashmut Ave, Columbus, OH 43212",
+    "services": [
+      "Residential & commercial roofing",
+      "Gutter installation & repair",
+      "Storm damage roof repairs",
+      "Custom sheet metal & flashing"
+    ],
+    "estimated_deal_value": 490.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:40+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1600,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "mandrells-pressure-cleaning-gainesville",
+    "business_name": "Mandrell's Pressure Cleaning, LLC",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Gainesville",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://mandrellspressurecleaning.com",
+    "public_phone": "+1 352-353-6017",
+    "whatsapp_number": "",
+    "address": "4821 NE 3rd Place, Gainesville, FL 32641",
+    "services": [
+      "Exterior house washing",
+      "Non-pressure roof cleaning",
+      "Driveway, walkway & paver cleaning",
+      "Screen enclosure & gutter cleaning"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:37+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 454,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "miller-and-sons-plumbing-ocala",
+    "business_name": "Miller & Sons Plumbing, Inc.",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Ocala",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://millerandsonsplumbing.net",
+    "public_phone": "+1 352-433-6525",
+    "whatsapp_number": "",
+    "address": "3700 SW 7th St, Ocala, FL 34474",
+    "services": [
+      "Residential & commercial plumbing",
+      "Farm plumbing",
+      "Drain cleaning & hydrojetting",
+      "Water treatment & septic/drainfields"
+    ],
+    "estimated_deal_value": 490.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:37+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 453,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "mission-plumbing-heating-air-san-antonio",
+    "business_name": "Mission Plumbing Heating & Air Conditioning Co. Inc.",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "San Antonio",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://mphac.com",
+    "public_phone": "+1 210-493-7057",
+    "whatsapp_number": "",
+    "address": "15444 Tradesman Rd, San Antonio, TX 78249",
+    "services": [
+      "Residential plumbing repairs & check-ups",
+      "Emergency plumbing service",
+      "HVAC installation & repair",
+      "Heating & cooling maintenance"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:40+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1366,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "ocala-mobile-detail-guys",
+    "business_name": "Ocala Mobile Detail Guys",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Ocala",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://www.ocalamobiledetailguys.com",
+    "public_phone": "+1 352-643-1961",
+    "whatsapp_number": "",
+    "address": "15771 SE 19th Avenue Rd, Ocala, FL 34488",
+    "services": [
+      "Mobile auto detailing",
+      "Hand car wash",
+      "Interior deep cleaning",
+      "Pressure washing & engine detailing"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:37+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 652,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "q-and-qs-lawn-care-orlando",
+    "business_name": "Q & Q's Lawn Care LLC",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Orlando",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://qandqslawncare.com",
+    "public_phone": "+1 407-902-7160",
+    "whatsapp_number": "",
+    "address": "Orlando, FL 32818",
+    "services": [
+      "Residential & commercial lawn mowing",
+      "Landscape design & sod installation",
+      "Patios, outdoor kitchens & hardscaping",
+      "Sprinkler repair & tree trimming"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:39+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 1594,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  },
+  {
+    "slug": "warrens-power-washing-ocala",
+    "business_name": "Warren's Power Washing",
+    "track": "US_LOCAL",
+    "category": "local_service",
+    "city": "Ocala",
+    "country": "US",
+    "primary_language": "en",
+    "missing_languages": [],
+    "website_url": "https://warrenspowerwashing.com",
+    "public_phone": "+1 352-489-3339",
+    "whatsapp_number": "",
+    "address": "3310 SW 74th Ave, Suite #402, Ocala, FL 34474",
+    "services": [
+      "Soft washing & house washing",
+      "Roof cleaning",
+      "Driveway & concrete pressure cleaning",
+      "Paver cleaning, sanding & sealing"
+    ],
+    "estimated_deal_value": 990.0,
+    "currency": "USD",
+    "opportunity_score": 15,
+    "audit": {
+      "audited_at": "2026-12-22T16:27:37+00:00",
+      "http_status": 200,
+      "uses_https": true,
+      "ssl_valid": true,
+      "load_ms": 610,
+      "has_viewport": true,
+      "has_meta_desc": true,
+      "has_booking_cta": true,
+      "has_whatsapp": false,
+      "languages_detected": [
+        "en"
+      ],
+      "issues": [
+        "No direct WhatsApp click-to-chat link detected"
+      ]
+    }
+  }
+]

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konekta Digital — Preview-First Conversion Websites</title>
+<meta name="description" content="We rebuild your website before you pay a cent. Trilingual EN/SR/HU websites, booking flows, and 24/7 AI lead capture.">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--acc:#0f766e;--acc2:#0d9488;--soft:#ccfbf1;--dark:#0b1120;--amber:#d97706}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;color:var(--ink)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.nav-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lang-sw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang-sw button{border:none;background:transparent;padding:6px 11px;font-size:12px;font-weight:700;cursor:pointer;color:var(--muted)}
+.lang-sw button.active{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.btn-p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn-p:hover{background:var(--acc2)}
+.btn-wa{background:#16a34a;border-color:#16a34a;color:#fff}
+.hero{padding:52px 0 38px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.eyebrow{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--soft);color:#115e59;font-size:12px;font-weight:800;margin-bottom:14px}
+h1{margin:0 0 12px;font-size:clamp(28px,4.5vw,44px);line-height:1.12;letter-spacing:-.03em}
+.lead{font-size:17px;color:var(--muted);margin:0 0 22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;font-size:12px;font-weight:700;color:#0f766e}
+.badges span{background:#ecfdf5;border:1px solid #a7f3d0;padding:4px 10px;border-radius:999px}
+.mock{background:var(--dark);color:#e2e8f0;border-radius:16px;padding:20px;box-shadow:0 18px 36px rgba(15,23,42,.16)}
+.mock h3{margin:0 0 10px;font-size:15px;color:#5eead4}
+.mock ul{margin:0;padding-left:18px;font-size:13.5px;color:#cbd5e1;display:grid;gap:6px}
+.mock-foot{margin-top:16px;padding-top:12px;border-top:1px solid #1e293b;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#94a3b8}
+section{padding:44px 0}
+.kicker{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}
+h2{margin:6px 0 8px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 22px;max-width:680px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.card.pop{border:2px solid var(--acc);box-shadow:0 12px 26px rgba(15,118,110,.1)}
+.pop-tag{align-self:flex-start;background:var(--acc);color:#fff;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;margin-bottom:8px;text-transform:uppercase}
+.price{font-size:32px;font-weight:800;letter-spacing:-.03em;margin:6px 0 4px}
+.price small{font-size:13px;font-weight:600;color:var(--muted)}
+.card ul{margin:12px 0 18px;padding-left:18px;font-size:13.5px;color:#334155;display:grid;gap:6px;flex:1}
+.roi-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.slider-row{margin-bottom:14px}
+.slider-row label{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:5px}
+.slider-row input[type=range]{width:100%;accent-color:var(--acc)}
+.roi-out{background:var(--dark);color:#fff;border-radius:12px;padding:18px;display:grid;gap:12px}
+.roi-num{font-size:28px;font-weight:800;color:#5eead4}
+.roi-lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8}
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:center}
+.filter-bar button{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:13px;cursor:pointer}
+.filter-bar button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.demo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.demo-card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.demo-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.score{font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:#fef3c7;color:#92400e;white-space:nowrap}
+.score.hot{background:#fee2e2;color:#991b1b}
+.demo-meta{font-size:12px;color:var(--muted)}
+.demo-issue{font-size:12.5px;color:#b45309;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 9px}
+.demo-links{display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.demo-links a{flex:1;text-align:center;font-size:12.5px;font-weight:700;padding:8px 10px;border-radius:8px;border:1px solid var(--line)}
+.demo-links a.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+.chat-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:640px}
+.chat-msg{background:#f1f5f9;border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:12px}
+.chat-opts{display:flex;flex-wrap:wrap;gap:8px}
+details{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:13px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;font-size:15px}
+details p{margin:8px 0 0;color:var(--muted);font-size:14px}
+.contact-card{background:var(--dark);color:#fff;border-radius:18px;padding:28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer{padding:26px 0 36px;color:var(--muted);font-size:12.5px;text-align:center;border-top:1px solid var(--line);margin-top:30px}
+@media(max-width:860px){.hero,.grid3,.roi-box{grid-template-columns:1fr}.hero{padding:32px 0 24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="dot"></span><span>Konekta Digital</span></a>
+    <div class="nav-right">
+      <div class="lang-sw" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="sr">SR</button>
+        <button type="button" data-lang="hu">HU</button>
+      </div>
+      <div class="lang-sw" role="group" aria-label="Currency">
+        <button type="button" data-curr="EUR" class="active">€</button>
+        <button type="button" data-curr="USD">$</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow" id="t-eye">Preview-First Studio · Sombor / Bezdan, Serbia</span>
+      <h1 id="t-h1">We rebuild your website before you pay a cent.</h1>
+      <p class="lead" id="t-lead">See your live mobile-first preview first — then decide. Native EN / SR / HU sites, online booking flows, and 24/7 AI lead capture for clinics, wineries, and local services.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#demos" id="t-cta1">Explore Live Previews</a>
+        <a class="btn btn-wa" id="hero-wa" href="https://wa.me/381656772870" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" id="hero-mail" href="mailto:h1ghe3a@protonmail.com">Email</a>
+      </div>
+      <div class="badges">
+        <span id="t-b1">48–72h turnaround</span>
+        <span id="t-b2">EN / SR / HU fluent</span>
+        <span id="t-b3">Pay only after approving preview</span>
+      </div>
+    </div>
+    <div class="mock">
+      <h3 id="t-mock-t">Every preview includes:</h3>
+      <ul>
+        <li id="t-m1">Mobile-first layout tuned for 360px phones</li>
+        <li id="t-m2">One-tap WhatsApp &amp; click-to-call bar</li>
+        <li id="t-m3">Instant booking / quote request modal</li>
+        <li id="t-m4">Native EN / SR / HU language switcher</li>
+        <li id="t-m5">Printable technical audit scorecard</li>
+      </ul>
+      <div class="mock-foot"><span>Zero upfront risk</span><span>Adrian Vičik</span></div>
+    </div>
+  </div>
+
+  <section id="pricing">
+    <div class="kicker" id="t-pk">Fixed Packages</div>
+    <h2 id="t-pt">Transparent pricing. Zero hidden retainers.</h2>
+    <p class="sub" id="t-pd">Invoiced in EUR (SEPA), USD (ACH/Wire), or RSD (domestic bank transfer) only after preview approval.</p>
+    <div class="grid3">
+      <div class="card">
+        <strong id="t-r-n">Conversion Refresh</strong>
+        <div class="price"><span id="p-refresh">€390</span> <small id="t-once1">one-time</small></div>
+        <p class="sub" style="margin:4px 0 8px;font-size:13.5px" id="t-r-s">Fast mobile-first redesign turning visitors into calls, WhatsApp chats, and inquiries (48–72h).</p>
+        <ul>
+          <li>Mobile-first responsive layout</li>
+          <li>Click-to-call, WhatsApp &amp; quote form</li>
+          <li>HTTPS, speed &amp; SEO hygiene</li>
+          <li>2 revision rounds + full code ownership</li>
+        </ul>
+        <a class="btn" href="#contact" id="t-ask1">Request Preview</a>
+      </div>
+      <div class="card pop">
+        <span class="pop-tag" id="t-pop">Most Popular</span>
+        <strong id="t-g-n">Trilingual Booking Machine</strong>
+        <div class="price"><span id="p-growth">€790</span> <small id="t-once2">one-time</small></div>
+        <p class="sub" style="margin:4px 0 8px;font-size:13.5px" id="t-g-s">Full multi-section site with EN/SR/HU toggle, instant booking modal &amp; 24/7 AI lead qualifier (5–7 days).</p>
+        <ul>
+          <li>Everything in Conversion Refresh</li>
+          <li>Native EN / SR / HU switcher (or US multi-service funnel)</li>
+          <li>Interactive booking / quote handoff</li>
+          <li>24/7 guided AI lead-qualifier widget</li>
+        </ul>
+        <a class="btn btn-p" href="#contact" id="t-ask2">Request Full Preview</a>
+      </div>
+      <div class="card">
+        <strong id="t-c-n">Care &amp; Growth Retainer</strong>
+        <div class="price"><span id="p-retainer">€79</span> <small id="t-mo">/ month</small></div>
+        <p class="sub" style="margin:4px 0 8px;font-size:13.5px" id="t-c-s">Hands-off uptime, SSL, copy edits, seasonal promos &amp; monthly checkups. Cancel anytime.</p>
+        <ul>
+          <li>SSL, uptime &amp; speed monitoring</li>
+          <li>Up to 2h/mo copy &amp; photo updates</li>
+          <li>Seasonal EN / SR / HU promos</li>
+          <li>Priority WhatsApp &amp; email support</li>
+        </ul>
+        <a class="btn" href="#contact" id="t-ask3">Ask About Care</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="roi">
+    <div class="kicker" id="t-rk">ROI Estimator</div>
+    <h2 id="t-rt">See how quickly one better site pays for itself.</h2>
+    <div class="roi-box">
+      <div>
+        <div class="slider-row">
+          <label><span id="t-rv">Avg. Customer / Patient Value</span><span id="roi-val-lbl">€250</span></label>
+          <input type="range" id="roi-val" min="50" max="1500" step="25" value="250">
+        </div>
+        <div class="slider-row">
+          <label><span id="t-ri">Monthly Web Inquiries</span><span id="roi-inq-lbl">30</span></label>
+          <input type="range" id="roi-inq" min="5" max="200" step="5" value="30">
+        </div>
+        <div class="slider-row">
+          <label><span id="t-rl">Conversion Lift</span><span id="roi-lift-lbl">25%</span></label>
+          <input type="range" id="roi-lift" min="10" max="60" step="5" value="25">
+        </div>
+      </div>
+      <div class="roi-out">
+        <div><div class="roi-lbl" id="t-radd">Est. Added Monthly Revenue</div><div class="roi-num" id="roi-rev">€938</div></div>
+        <div><div class="roi-lbl" id="t-rpay">Booking Package Payback</div><div class="roi-num" id="roi-days">26 days</div></div>
+        <div style="font-size:12px;color:#94a3b8" id="t-rnote">Illustrative estimate assuming 50% close rate on extra inquiries.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demos">
+    <div class="kicker" id="t-dk">Live Concept Showcase</div>
+    <h2 id="t-dt">Private redesign previews &amp; technical audits</h2>
+    <p class="sub" id="t-dd">Every preview is an unofficial concept paired with real measured HTTP, SSL, mobile, booking, and language checks.</p>
+    <div class="filter-bar">
+      <button type="button" data-track="ALL" class="active">All (<span id="cnt-all">0</span>)</button>
+      <button type="button" data-track="EU_REGIONAL">EU · RS/HU (<span id="cnt-eu">0</span>)</button>
+      <button type="button" data-track="US_LOCAL">US Local (<span id="cnt-us">0</span>)</button>
+    </div>
+    <div class="demo-grid" id="demo-grid"><p class="sub">Loading previews…</p></div>
+  </section>
+
+  <section id="qualifier">
+    <div class="kicker" id="t-qk">AI Lead Qualifier Demo</div>
+    <h2 id="t-qt">What your visitors experience 24/7</h2>
+    <div class="chat-box">
+      <div class="chat-msg" id="chat-msg">Hi! What kind of business do you run?</div>
+      <div class="chat-opts" id="chat-opts"></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2 id="t-fq">Quick FAQ</h2>
+    <details><summary id="t-f1q">How does preview-first work?</summary><p id="t-f1a">We audit your current website and build a working redesign concept first. You inspect it on your own phone before committing a cent.</p></details>
+    <details><summary id="t-f2q">Do I own the website and domain?</summary><p id="t-f2a">Yes — 100% ownership transfers upon final payment, with zero platform lock-in.</p></details>
+    <details><summary id="t-f3q">How can I pay?</summary><p id="t-f3a">EUR via SEPA transfer, USD via ACH or wire, or RSD via Serbian domestic bank transfer (50% kickoff / 50% on launch).</p></details>
+  </section>
+
+  <section id="contact">
+    <div class="contact-card">
+      <div>
+        <h2 style="margin:0 0 6px;color:#fff" id="t-ct">Ready to see your preview?</h2>
+        <div style="color:#cbd5e1;font-size:14px">Adrian Vičik · Sombor / Bezdan, Serbia · h1ghe3a@protonmail.com · +381 65 677 2870</div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-wa" id="foot-wa" href="https://wa.me/381656772870" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-p" id="foot-mail" href="mailto:h1ghe3a@protonmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Konekta Digital · Preview-First EN / SR / HU Conversion Studio · No client bank data or private emails are published on this site.</footer>
+
+<script>
+(function(){
+  const PRICES={EUR:{s:"€",r:390,g:790,c:79},USD:{s:"$",r:490,g:990,c:129}};
+  const T={
+    en:{eye:"Preview-First Studio · Sombor / Bezdan, Serbia",h1:"We rebuild your website before you pay a cent.",lead:"See your live mobile-first preview first — then decide. Native EN / SR / HU sites, online booking flows, and 24/7 AI lead capture.",cta1:"Explore Live Previews",b1:"48–72h turnaround",b2:"EN / SR / HU fluent",b3:"Pay only after approving preview",mockT:"Every preview includes:",pk:"Fixed Packages",pt:"Transparent pricing. Zero hidden retainers.",pd:"Invoiced in EUR (SEPA), USD (ACH/Wire), or RSD (domestic bank) only after preview approval.",once:"one-time",mo:"/ month",pop:"Most Popular",rk:"ROI Estimator",rt:"See how quickly one better site pays for itself.",rv:"Avg. Customer Value",ri:"Monthly Inquiries",rl:"Conversion Lift",radd:"Est. Added Monthly Revenue",rpay:"Package Payback",dk:"Live Concept Showcase",dt:"Private redesign previews & technical audits",dd:"Every preview is an unofficial concept paired with real measured checks.",qk:"AI Lead Qualifier Demo",qt:"What your visitors experience 24/7",fq:"Quick FAQ",ct:"Ready to see your preview?",waMsg:"Hi Adrian, I'd like a free website preview for my business."},
+    sr:{eye:"Preview-First Studio · Sombor / Bezdan, Srbija",h1:"Redizajniramo vaš sajt pre nego što platite i jedan evro.",lead:"Prvo pogledajte svoj živi prikaz na telefonu — pa onda odlučite. EN / SR / HU sajtovi, onlajn zakazivanje i 24/7 AI kvalifikacija upita.",cta1:"Pogledaj demo prikaze",b1:"Rok 48–72h",b2:"SR / HU / EN tečno",b3:"Plaćate tek kad odobrite prikaz",mockT:"Svaki prikaz uključuje:",pk:"Fiksni paketi",pt:"Jasne cene bez skrivenih troškova.",pd:"Plaćanje u EUR (SEPA), USD (ACH/Wire) ili RSD (tekući račun) tek nakon odobrenja prikaza.",once:"jednokratno",mo:"/ mesečno",pop:"Najpopularnije",rk:"ROI Kalkulator",rt:"Koliko brzo se novi sajt isplati?",rv:"Prosečna vrednost klijenta",ri:"Mesečnih upita",rl:"Povećanje konverzije",radd:"Procena dodatnog prihoda",rpay:"Povraćaj investicije",dk:"Primeri uživo",dt:"Demo prikazi i tehničke analize",dd:"Svaki prikaz je nezvanični koncept uparen sa stvarnim tehničkim proverama.",qk:"AI Kvalifikator Demo",qt:"Šta vaši posetioci vide 24/7",fq:"Česta pitanja",ct:"Spremni za vaš besplatan prikaz?",waMsg:"Zdravo Adriane, želim besplatan demo prikaz sajta za moj biznis."},
+    hu:{eye:"Preview-First Stúdió · Zombor / Bezdán",h1:"Újraépítjük a weboldalát, mielőtt egyetlen eurót fizetne.",lead:"Először nézze meg az élő mobil előnézetet — utána döntsön. HU / SR / EN oldalak, online foglalás és 24/7 AI előszűrés.",cta1:"Élő demók megtekintése",b1:"48–72 órás átfutás",b2:"HU / SR / EN folyékonyan",b3:"Fizetés csak jóváhagyás után",mockT:"Minden előnézet tartalmazza:",pk:"Fix csomagok",pt:"Átlátható árak, rejtett díjak nélkül.",pd:"EUR (SEPA), USD (ACH/Wire) vagy RSD átutalás csak az előnézet jóváhagyása után.",once:"egyszeri",mo:"/ hó",pop:"Legnépszerűbb",rk:"ROI Kalkulátor",rt:"Milyen gyorsan térül meg az új oldal?",rv:"Átlagos ügyfélérték",ri:"Havi megkeresés",rl:"Konverzió-növekedés",radd:"Becsült havi többletbevétel",rpay:"Megtérülési idő",dk:"Élő demók",dt:"Személyre szabott előnézetek és riportok",dd:"Minden előnézet nem hivatalos koncepció valós technikai mérésekkel.",qk:"AI Előszűrő Demó",qt:"Amit a látogatók 24/7 tapasztalnak",fq:"Gyakori kérdések",ct:"Kér ingyenes előnézetet?",waMsg:"Szia Adrián, szeretnék egy ingyenes weboldal-előnézetet a vállalkozásomhoz."}
+  };
+  let lang="en",curr="EUR",track="ALL",items=[];
+  const esc=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const setTxt=(id,v)=>{const el=document.getElementById(id);if(el)el.textContent=v;};
+  function applyLang(){
+    const d=T[lang];
+    document.documentElement.lang=lang;
+    setTxt("t-eye",d.eye);setTxt("t-h1",d.h1);setTxt("t-lead",d.lead);setTxt("t-cta1",d.cta1);
+    setTxt("t-b1",d.b1);setTxt("t-b2",d.b2);setTxt("t-b3",d.b3);setTxt("t-mock-t",d.mockT);
+    setTxt("t-pk",d.pk);setTxt("t-pt",d.pt);setTxt("t-pd",d.pd);
+    setTxt("t-once1",d.once);setTxt("t-once2",d.once);setTxt("t-mo",d.mo);setTxt("t-pop",d.pop);
+    setTxt("t-rk",d.rk);setTxt("t-rt",d.rt);setTxt("t-rv",d.rv);setTxt("t-ri",d.ri);setTxt("t-rl",d.rl);
+    setTxt("t-radd",d.radd);setTxt("t-rpay",d.rpay);
+    setTxt("t-dk",d.dk);setTxt("t-dt",d.dt);setTxt("t-dd",d.dd);
+    setTxt("t-qk",d.qk);setTxt("t-qt",d.qt);setTxt("t-fq",d.fq);setTxt("t-ct",d.ct);
+    const waHref="https://wa.me/381656772870?text="+encodeURIComponent(d.waMsg);
+    const mailHref="mailto:h1ghe3a@protonmail.com?subject="+encodeURIComponent("Konekta Digital — Free Preview")+"&body="+encodeURIComponent(d.waMsg);
+    document.getElementById("hero-wa").href=waHref;document.getElementById("foot-wa").href=waHref;
+    document.getElementById("hero-mail").href=mailHref;document.getElementById("foot-mail").href=mailHref;
+    document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
+    updatePrices();
+  }
+  function updatePrices(){
+    const p=PRICES[curr];
+    setTxt("p-refresh",p.s+p.r);setTxt("p-growth",p.s+p.g);setTxt("p-retainer",p.s+p.c);
+    document.querySelectorAll("[data-curr]").forEach(b=>b.classList.toggle("active",b.dataset.curr===curr));
+    updateRoi();
+  }
+  function updateRoi(){
+    const p=PRICES[curr];
+    const val=+document.getElementById("roi-val").value;
+    const inq=+document.getElementById("roi-inq").value;
+    const lift=+document.getElementById("roi-lift").value;
+    setTxt("roi-val-lbl",p.s+val);setTxt("roi-inq-lbl",inq);setTxt("roi-lift-lbl",lift+"%");
+    const rev=Math.round(inq*(lift/100)*0.5*val);
+    setTxt("roi-rev",p.s+rev.toLocaleString());
+    const days=rev>0?Math.max(1,Math.round((p.g/rev)*30)):999;
+    setTxt("roi-days",days+" days");
+  }
+  function renderDemos(){
+    const grid=document.getElementById("demo-grid");
+    const filtered=track==="ALL"?items:items.filter(x=>x.track===track);
+    if(!filtered.length){grid.innerHTML='<p class="sub">No previews in this filter.</p>';return;}
+    grid.innerHTML=filtered.map(x=>{
+      const sc=x.opportunity_score||0;
+      const top=(x.audit&&x.audit.issues&&x.audit.issues[0])||"Conversion & mobile preview ready";
+      const s=encodeURIComponent(x.slug);
+      return `<article class="demo-card">
+        <div class="demo-top"><strong>${esc(x.business_name)}</strong><span class="score ${sc>=60?'hot':''}">${sc}/100</span></div>
+        <div class="demo-meta">${esc(x.city)}, ${esc(x.country)} · ${esc(x.category.replace("_"," "))} · ${esc(x.primary_language.toUpperCase())}</div>
+        <div class="demo-issue">${esc(top)}</div>
+        <div class="demo-links">
+          <a class="p" href="./preview.html?p=${s}">Live Preview</a>
+          <a href="./audit.html?p=${s}">Audit Scorecard</a>
+        </div>
+      </article>`;
+    }).join("");
+  }
+  const STEPS=[
+    {q:"Step 1/3 — What kind of business do you run?",opts:["Dental / Medical Clinic","Winery / Guesthouse","Home / Local Service"]},
+    {q:"Step 2/3 — Biggest website goal?",opts:["More WhatsApp / Phone Leads","Online Booking Flow","EN / SR / HU Languages"]},
+    {q:"Step 3/3 — Recommended next step:",done:true}
+  ];
+  let ans=[];
+  function renderChat(){
+    const idx=ans.length,st=STEPS[Math.min(idx,2)];
+    const msg=document.getElementById("chat-msg"),opts=document.getElementById("chat-opts");
+    if(st.done){
+      const pkg=ans[1]==="Online Booking Flow"||ans[1]==="EN / SR / HU Languages"?"Trilingual Booking Machine":"Conversion Refresh";
+      const txt=`I run a ${ans[0]} and want: ${ans[1]}. Please send a preview for ${pkg}!`;
+      msg.textContent=`Perfect fit: ${pkg}. Tap below to request your free preview directly on WhatsApp.`;
+      opts.innerHTML=`<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/381656772870?text=${encodeURIComponent(txt)}">Send to WhatsApp</a><button class="btn" type="button" id="chat-reset">Restart</button>`;
+      document.getElementById("chat-reset").onclick=()=>{ans=[];renderChat();};
+      return;
+    }
+    msg.textContent=st.q;
+    opts.innerHTML=st.opts.map(o=>`<button type="button" class="btn">${esc(o)}</button>`).join("");
+    opts.querySelectorAll("button").forEach(b=>b.onclick=()=>{ans.push(b.textContent);renderChat();});
+  }
+  document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;applyLang();});
+  document.querySelectorAll("[data-curr]").forEach(b=>b.onclick=()=>{curr=b.dataset.curr;updatePrices();});
+  ["roi-val","roi-inq","roi-lift"].forEach(id=>document.getElementById(id).oninput=updateRoi);
+  document.querySelectorAll("[data-track]").forEach(b=>b.onclick=()=>{
+    track=b.dataset.track;
+    document.querySelectorAll("[data-track]").forEach(x=>x.classList.toggle("active",x.dataset.track===track));
+    renderDemos();
+  });
+  fetch("./prospects_public.json").then(r=>r.json()).then(data=>{
+    items=Array.isArray(data)?data:[];
+    setTxt("cnt-all",items.length);
+    setTxt("cnt-eu",items.filter(x=>x.track==="EU_REGIONAL").length);
+    setTxt("cnt-us",items.filter(x=>x.track==="US_LOCAL").length);
+    renderDemos();
+  }).catch(()=>{document.getElementById("demo-grid").innerHTML='<p class="sub">Unable to load previews right now.</p>';});
+  applyLang();renderChat();
+})();
+</script>
+</body>
+</html>
